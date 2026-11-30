@@ -1,7 +1,6 @@
 const express = require("express");
 
-// CORREÇÃO: Inicialize o app chamando a função express()
-const app = express(); 
+const app = require("./src");
 
 const PORT = 3000;
 
